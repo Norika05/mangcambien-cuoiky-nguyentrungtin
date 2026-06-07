@@ -1,6 +1,6 @@
 # Đồ án Mạng Cảm Biến (ELE1421) - Nhận diện âm thanh giao thông trên Edge Impulse
 
-## 📌 Thông tin sinh viên
+##  Thông tin sinh viên
 * **Họ và tên:** Nguyễn Trung Tín
 * **Mã số sinh viên:** N23DCCI071
 * **Lớp:** D23CQCI01-N
@@ -9,10 +9,10 @@
 
 ---
 
-## 🚗 Tổng quan đề tài
+##  Tổng quan đề tài
 Đề tài tập trung xây dựng một mô hình TinyML phân loại âm thanh giao thông đô thị nhằm ứng dụng cho các hệ thống giám sát hoặc thiết bị hỗ trợ người tham gia giao thông. Mô hình trích xuất đặc trưng bằng kỹ thuật **Mel-Spectrogram (MFE)** và phân loại thông qua mạng nơ-ron tích chập **(CNN)**, chạy mô phỏng thời gian thực bằng cấu trúc **WebAssembly** trực tiếp trên trình duyệt máy tính.
 
-### 📊 Thông số tập dữ liệu (Dataset)
+### Thông số tập dữ liệu (Dataset)
 * **Tổng số mẫu:** 250 mẫu âm thanh dạng sóng `.wav` (Thời lượng 1000ms/mẫu, Tần số lấy mẫu 16000 Hz, Kênh Mono).
 * **Cân bằng dữ liệu:** 5 nhãn âm thanh, mỗi nhãn có chính xác 50 mẫu (Không bị lệch dữ liệu).
 * **Danh sách 5 nhãn:** `coi_o_to`, `ken_xe_may`, `chuong_xe_dap`, `coi_canh_sat`, `noise`.
@@ -20,7 +20,7 @@
 
 ---
 
-## 📈 Kết quả huấn luyện mô hình
+##  Kết quả huấn luyện mô hình
 * **Độ chính xác (Validation Accuracy):** 97.5%
 * **Hàm mất mát (Loss):** 0.14
 * **Độ trễ xử lý tín hiệu số (DSP Latency):** 150 ms
@@ -29,13 +29,13 @@
 
 ---
 
-## 🔗 Liên kết dự án Edge Impulse
+##  Liên kết dự án Edge Impulse
 Giảng viên có thể truy cập và kiểm chứng trực tiếp toàn bộ pipeline thiết kế, tập dữ liệu cũng như ma trận nhầm lẫn (Confusion Matrix) của dự án công khai tại đây:
-👉 **[Dự án Edge Impulse - Traffic Audio Classification](https://studio.edgeimpulse.com/public/1018593/live)**
+--> **[Dự án Edge Impulse - Traffic Audio Classification](https://studio.edgeimpulse.com/public/1018593/live)**
 
 ---
 
-## 📁 Cấu trúc kho lưu trữ
+##  Cấu trúc kho lưu trữ
 * `docs/`: Chứa file báo cáo tiểu luận (.docx) và Slide thuyết trình cuối kỳ (.pptx).
 * `edge-impulse-project/`: Chứa các thông tin cấu hình liên quan đến mô hình.
 * `README.md`: File mô tả tổng quan dự án.
