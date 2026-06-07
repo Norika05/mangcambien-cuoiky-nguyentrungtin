@@ -35,7 +35,7 @@ Giảng viên có thể truy cập và kiểm chứng trực tiếp toàn bộ p
 
 ---
 
-##  Cấu trúc kho lưu trữ
-* `docs/`: Chứa file báo cáo tiểu luận (.docx) và Slide thuyết trình cuối kỳ (.pptx).
-* `edge-impulse-project/`: Chứa các thông tin cấu hình liên quan đến mô hình.
-* `README.md`: File mô tả tổng quan dự án.
+## 📁 Cấu Trúc Kho Lưu Trữ
+- `NguyenTrungTin_final_cuoiky.docx`: File báo cáo tiểu luận hoàn chỉnh (48 trang).
+- `NguyenTrungTin_slide_cuoiky.pptx`: Slide thuyết trình cuối kỳ phục vụ báo cáo vấn đáp.
+- `edge_impulse_wasm_deployment.zip`: Thư viện mã nguồn WebAssembly được đóng gói từ mô hình 1D CNN trên Edge Impulse.
